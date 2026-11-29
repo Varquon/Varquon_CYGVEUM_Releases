@@ -1,4 +1,22 @@
-# Varquon CYGVEUM
+<h1 align="center">Varquon CYGVEUM</h1>
+
+<p align="center">
+  <a href="https://github.com/Varquon/Varquon_CYGVEUM_Releases/releases/latest/download/varquon-cygveum-windows.zip"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for-Windows-0078D6?style=for-the-badge" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/Varquon/Varquon_CYGVEUM_Releases/releases/latest/download/varquon-cygveum-linux.zip"><img alt="Download for Linux" src="https://img.shields.io/badge/Download_for-Linux-E95420?style=for-the-badge" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/Varquon/Varquon_CYGVEUM_Releases/releases/latest/download/varquon-cygveum-macos.zip"><img alt="Download for macOS" src="https://img.shields.io/badge/Download_for-macOS-333333?style=for-the-badge" height="44"></a>
+</p>
+
+<p align="center">
+  <strong>⬇️ Latest version:</strong>
+  <a href="https://github.com/Varquon/Varquon_CYGVEUM_Releases/releases/latest/download/varquon-cygveum-windows.zip">Windows</a> ·
+  <a href="https://github.com/Varquon/Varquon_CYGVEUM_Releases/releases/latest/download/varquon-cygveum-linux.zip">Linux</a> ·
+  <a href="https://github.com/Varquon/Varquon_CYGVEUM_Releases/releases/latest/download/varquon-cygveum-macos.zip">macOS</a>
+  &nbsp;|&nbsp; <a href="https://github.com/Varquon/Varquon_CYGVEUM_Releases/releases">All releases</a>
+</p>
+
+---
 
 An all-in-one IDE for **FPAA** (Field-Programmable Analog Array) design —
 a schematic editor, compiler, and device programmer in one application.
@@ -8,11 +26,6 @@ a schematic editor, compiler, and device programmer in one application.
 You sketch an analog circuit on screen, press **Compile** to turn it into a
 configuration the chip understands, and press **Program** to send it to a
 device plugged into your USB port. No command line, no toolchain to set up.
-
-<p align="center">
-  <a href="../../releases/latest"><strong>⬇️&nbsp; Download Varquon CYGVEUM</strong></a>
-  &nbsp;·&nbsp; Windows · macOS · Linux
-</p>
 
 ---
 
@@ -56,16 +69,18 @@ reconfigures a real chip.
 
 No installation, no setup. Just download and run.
 
-1. Go to the [**Releases**](../../releases) page.
-2. Download the file for your operating system and unzip it:
+1. Download the file for your operating system (always the latest version)
+   and unzip it:
 
    | Your system | Download | After unzipping, run |
    |-------------|----------|----------------------|
-   | **Windows** | `varquon-cygveum-windows.zip` | `varquon-cygveum.exe` |
-   | **macOS**   | `varquon-cygveum-macos.zip`   | `Varquon CYGVEUM.app` |
-   | **Linux**   | `varquon-cygveum-linux.zip`   | `varquon-cygveum` |
+   | **Windows** | [`varquon-cygveum-windows.zip`](https://github.com/Varquon/Varquon_CYGVEUM_Releases/releases/latest/download/varquon-cygveum-windows.zip) | `varquon-cygveum.exe` |
+   | **Linux**   | [`varquon-cygveum-linux.zip`](https://github.com/Varquon/Varquon_CYGVEUM_Releases/releases/latest/download/varquon-cygveum-linux.zip)   | `varquon-cygveum` |
+   | **macOS**   | [`varquon-cygveum-macos.zip`](https://github.com/Varquon/Varquon_CYGVEUM_Releases/releases/latest/download/varquon-cygveum-macos.zip)   | `Varquon CYGVEUM.app` |
 
-3. Double-click it. That's it.
+   Older versions are on the [**Releases**](../../releases) page.
+
+2. Double-click it. That's it.
 
 ### First-run security warning
 
