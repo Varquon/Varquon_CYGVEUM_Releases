@@ -3,3 +3,6 @@
 # the CI pipeline, not committed.
 .DS_Store
 Thumbs.db
+
+# Local editor / assistant settings
+.claude/
