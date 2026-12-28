@@ -10,6 +10,69 @@
   Fixed sub-headings, phrased from the user's point of view.
 -->
 
+## v2.1.0 — 2026-12-29
+### Added
+- New board **pcb_poc_v1** (IC **ic_poc_v1**): the ESP32 proof-of-concept board
+  without an FPAA IC. It has a 1k and a 5k resistor, one capacitor, four
+  MOSFETs, five external pins and two ADC pins.
+- Capacitors can now be used in a design when the board has one.
+- Compile now also stops a design that would short two separate signals
+  together, or short a signal to power or ground through a transistor whose
+  source is wired inside the device. The finished switch list is checked again
+  before it is written.
+- On boards that can report their switches, programming now checks the result
+  and shows an error if the board does not answer or does not match. The Verify
+  and Test Connection buttons appear for these boards.
+- On **pcb_poc_v1** transistors have three terminals (gate, drain, source); the
+  body is already connected to the source on the board. There is no width or
+  length to set: the properties window and the Inspector show the ratings of the
+  transistors on the board instead. Compile picks the right one of each pair
+  from the wiring. Older schematics open with the body wire removed.
+- On **pcb_poc_v1** VDD is always 3.3 V.
+- Unused ADC pins (ADC1, ADC2) are now tied to ground automatically when a
+  design does not use them, so they read a steady 0 V instead of drifting. An
+  ADC pin the design does use is left connected as drawn.
+- In the New Project window the IC and the board are tied together: choosing one
+  selects the other, and a pair that does not belong together can't be used.
+- New parts start with a value the board really has (on **pcb_poc_v1** 1k or 5k
+  resistors and a 4.7u capacitor), and the properties window lists the board's
+  values to choose from.
+- **Reset Device** opens every switch in the IC. It is on the Program page, in the
+  Flow menu and next to Compile and Program, for every IC.
+- The waveform viewer is now a working oscilloscope in a tab of its own, next to
+  the schematic, and shows live signals from the board's ADC pins. Open it from
+  the Flow menu, the Program page, or with `waveform` in the console. It pauses by
+  itself while you program, verify or reset the board.
+  - **Autoset** picks the time and voltage scales that fit the signal, and
+    repeating signals stand still.
+  - Zoom with the mouse wheel and drag the trace to move along it. Over the
+    voltage axis the wheel zooms the voltage instead of the time. **Stop** holds
+    the capture, to look at any part of it closely.
+  - Time and voltage cursors to drag, and measurements: frequency, period,
+    peak-to-peak, max, min, average, RMS, duty, rise and fall time.
+  - Trigger on a channel's rising or falling edge at any level, with Auto and
+    Normal modes, and **Single** to capture one screen.
+  - A voltage scale, position and AC/DC setting for each channel, a math trace
+    (sum or difference), and averaging against noise.
+  - Save the screen as a picture or the samples as a CSV table.
+  - Time scales from 10 µs to 1 s per division. On **pcb_poc_v1** signals up to
+    about 38 kHz show their true shape, and the viewer says so when a signal is
+    faster.
+  - If the board is reset by its own buttons, a message says so. Turn it off in
+    the message or in Settings.
+- Full screen for the schematic and the waveform: press F11, or use the button
+  on the page. **Exit full screen**, F11 or Esc goes back.
+- Text files opened in a tab show line numbers.
+
+### Fixed
+- The Program page now uses the settings of the project's IC.
+- Programming only counts as done once the switches have been read back and match.
+  For an IC that can't report back, the app now says the result is not verified.
+- The Target IC details in the Device view are no longer squashed on a small
+  window; the view scrolls instead.
+- Closing the app with a project open no longer sometimes ends in a Windows
+  "stopped working" error.
+
 ## v2.0.0 — 2026-11-22
 ### Fixed
 - Clicking a part to select it no longer marks the file as unsaved or adds
@@ -96,6 +159,7 @@
 - **Help ▸ Console Commands** lists every console command with its usage, a
   description and an example; search it and click **Put in console** to try
   one. `help <command>` in the console shows the same details.
+
 
 ## v1.2.3 — 2026-06-04
 ### Changed

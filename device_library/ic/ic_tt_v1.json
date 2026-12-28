@@ -8,6 +8,7 @@
         "10": 115200,
         "11": 230400
     },
+    "reset_command": "RESET",
     "verify" : 0,
     "waveform" : 1,
     "waveform_bits": 8,
